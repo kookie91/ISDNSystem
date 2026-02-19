@@ -1,0 +1,11 @@
+﻿@{
+    ViewData["Title"] = "Home";
+    var userName = Context.Session.GetString("UserName");
+}
+
+<h2 style="text-align:center; color:#333;">
+    Welcome @userName!
+</h2>
+<p style="text-align:center; color:#555; margin-bottom:20px;">
+    You are logged in. <a asp-controller="Account" asp-action="Logout">Logout</a>
+</p>

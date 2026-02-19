@@ -1,0 +1,20 @@
+﻿@{
+    ViewData["Title"] = "Test Database";
+}
+
+<h1>Database Connection Test</h1>
+
+<div class="alert @(ViewBag.Success ? "alert-success" : "alert-danger")">
+    @ViewBag.Message
+</div>
+
+@if (ViewBag.Success == true)
+{
+    <p>Your database is properly configured and connected!</p>
+    <a asp-action="Index" class="btn btn-primary">Go to Home</a>
+}
+else
+{
+    <p>Please check your connection string in appsettings.json</p>
+    <a asp-action="Index" class="btn btn-secondary">Back to Home</a>
+}
